@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+.app {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.app.dark {
+  background: #222;
+  color: white;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.preferences {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.preferences select {
+  margin-left: 5px;
+  padding: 4px 6px;
+}
+
+.workout-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.workout-form input, .workout-form button {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+}
+
+.workout-form button {
+  background: #28a745;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.workout-list {
+  margin-top: 10px;
+}
+
+.workout-card {
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  background: #fafafa;
+  border: 1px solid #ddd;
+}
+
+.app.dark .workout-card {
+  background: #333;
+  border: 1px solid #555;
+}
+
+.screen-info {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: gray;
+}
